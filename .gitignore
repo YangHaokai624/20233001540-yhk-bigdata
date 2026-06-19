@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+
+# CSV data files (too large for GitHub, regenerate via 01_数据预处理.py)
+code/*.csv
+code/*.json
+
+# Office temp files
+
+~$*.xlsx
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
